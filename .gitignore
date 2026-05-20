@@ -1,0 +1,40 @@
+# ==========================================
+# ECE NTUA SLP Lab 2 Git Exclusions
+# ==========================================
+
+# 1. Large PyTorch Checkpoints (Crucial - prevents pushing 477MB+ files)
+*.pt
+*.pth
+*.bin
+*.ckpt
+**/slp-labs/lab3/*_best_model.pt
+**/Deliverables/main_python_code/*_best_model.pt
+
+# 2. Word Embeddings (hundreds of MBs/GBs)
+**/embeddings/
+*.txt
+*.zip
+*.tar.gz
+
+# 3. Raw Datasets
+**/datasets/
+
+# 4. Python & Jupyter Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# 5. Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# 6. IDEs & System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
